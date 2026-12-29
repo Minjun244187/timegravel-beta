@@ -74,5 +74,6 @@ html[lang=en] .say h2{font-size:min(17vw,25vh,220px)}html[lang=ja] .say h2{font-
 #bye h2{-webkit-text-stroke:.09em var(--ink);paint-order:stroke fill;font-size:clamp(40px,7.6vw,112px);line-height:1.1;margin-bottom:34px;text-wrap:balance}
 @media (max-width:760px) and (min-height:521px){.say{top:max(112px,14vh)}}
 @media (max-width:560px){.sheet li{padding-left:0}.sheet li:before{position:static;display:block;margin-bottom:8px}.sheet li .key{width:100%}.langs button{padding:0 9px}}
+@media (max-height:779px) and (min-aspect-ratio:21/20){.hint{display:none}.sub{margin-bottom:14px}}
 @media (max-height:520px){.say h2,html[lang] .say h2,html[lang] #play .say h2{font-size:17vh}.hint{display:none}.sub{margin-bottom:10px;font-size:17px}.hero .key{padding:10px 20px 9px;font-size:18px}#bye h2{font-size:11vh;margin-bottom:14px}}
 @media (prefers-reduced-motion:reduce){.rew svg{animation:none}}

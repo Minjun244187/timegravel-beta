@@ -48,7 +48,7 @@ function measure(force){ const w=document.documentElement.clientWidth,h=innerHei
  S=clamp(min(H*.128,W*.165),40,150); G=max(64,H*.115); vw=W/S; heroLay(); }
 const wide=()=>W/H>1.05;
 let lay={};
-function heroLay(){ const one=wide(),lh=one?min(H*(H<520?.22:.27),W*.115):min(W*.265,H*.17); lay={one,lh,top:one?max(H<520?52:76,H*.12):max(78,H*.105)}; lay.y=one?lay.top+lh*1.12:lay.top+lh*2.08; document.documentElement.style.setProperty('--heroY',round(lay.y)+'px'); }
+function heroLay(){ const one=wide(),lh=one?min(H*(H<780?.215:.27),W*.115):min(W*.265,H*.17); lay={one,lh,top:one?max(H<520?52:H<780?66:76,H<780?0:H*.12):max(78,H*.105)}; lay.y=one?lay.top+lh*1.12:lay.top+lh*2.08; document.documentElement.style.setProperty('--heroY',round(lay.y)+'px'); }
 
 /* ---------- sky: a day that follows the scroll ---------- */
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),SKY=[ // top, bottom, far hill, near hill, night
