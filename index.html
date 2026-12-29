@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Timegravel beta test</title>
-<meta name="description" content="Build it, break it, rewind it. Join the Android beta of Timegravel, a wind-up doll physics sandbox.">
+<meta name="description" content="Play it before the official release. Build it, break it, rewind it in the Android beta of Timegravel, a wind-up doll physics sandbox.">
 <meta name="theme-color" content="#176f8a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Timegravel beta test">
-<meta property="og:description" content="Build it, break it, rewind it. Join the Android beta.">
+<meta property="og:description" content="Play it before the official release. Build it, break it, rewind it in the Android beta of Timegravel, a wind-up doll physics sandbox.">
 <meta property="og:url" content="https://minjun244187.github.io/timegravel-beta/">
 <meta property="og:image" content="https://minjun244187.github.io/timegravel-beta/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="assets/dolls.webp">
-<link rel="stylesheet" href="assets/style.css?2">
+<link rel="stylesheet" href="assets/style.css?3">
 </head>
 <body>
 <canvas id="back" aria-hidden="true"></canvas>
@@ -37,9 +37,10 @@
       <div class="hero" id="hero">
         <h1><span class="vh">Timegravel</span></h1>
         <p class="sub" data-t="sub">A physics sandbox of wind-up dolls. Build it, break it, rewind it.</p>
-        <a class="key" href="#join" data-t="cta">Become a beta tester</a>
-        <p class="hint" data-t="hint">Scroll to make time move</p>
+        <p class="beta" data-t="beta">Play it now, before the official release!</p>
+        <a class="key" href="#join" data-t="cta">Join and play now</a>
       </div>
+      <p class="hint" id="hint" data-t="hint">Scroll down to make time move</p>
       <div class="say" data-a="1.02" data-b="2.28"><h2 data-t="h1">Build it</h2><p data-t="p1"></p></div>
       <div class="say" data-a="2.42" data-b="3.30"><h2 data-t="h2">Drive it</h2><p data-t="p2"></p></div>
       <div class="say" data-a="3.62" data-b="4.92"><h2 data-t="h3">Break it</h2><p data-t="p3"></p></div>
@@ -59,6 +60,7 @@
     <div class="sheet" id="sheet">
       <h2 data-t="jh">Become a beta tester</h2>
       <p class="lead" data-t="jl"></p>
+      <div class="note what"><h3 data-t="qh"></h3><p data-t="qp"></p></div>
       <p class="note" id="ios" hidden data-t="ios"></p>
       <div class="note" id="inapp" hidden><p data-t="inapp"></p><button type="button" class="key small plain" id="copy" data-t="copy">Copy this page's link</button></div>
       <ol>
@@ -80,7 +82,7 @@
 <noscript><p style="position:relative;z-index:9;background:#fff;padding:20px"><a href="https://groups.google.com/g/timegravel-beta-testers">Join the Timegravel beta tester group</a></p></noscript>
 <script src="assets/data.js"></script>
 <script src="assets/matter.min.js"></script>
-<script src="assets/text.js"></script>
-<script src="assets/app.js?2"></script>
+<script src="assets/text.js?3"></script>
+<script src="assets/app.js?3"></script>
 </body>
 </html>

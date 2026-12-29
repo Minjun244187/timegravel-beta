@@ -48,7 +48,7 @@ function measure(force){ const w=document.documentElement.clientWidth,h=innerHei
  S=clamp(min(H*.128,W*.165),40,150); G=max(64,H*.115); vw=W/S; heroLay(); }
 const wide=()=>W/H>1.05;
 let lay={};
-function heroLay(){ const one=wide(),lh=one?min(H*(H<780?.215:.27),W*.115):min(W*.265,H*.17); lay={one,lh,top:one?max(H<520?52:H<780?66:76,H<780?0:H*.12):max(78,H*.105)}; lay.y=one?lay.top+lh*1.12:lay.top+lh*2.08; document.documentElement.style.setProperty('--heroY',round(lay.y)+'px'); }
+function heroLay(){ const one=wide(),lh=one?min(H*(H<780?.175:.27),W*.115):min(W*.265,H*.17); lay={one,lh,top:one?max(H<520?52:H<780?58:76,H<780?0:H*.12):max(78,H*.105)}; lay.y=one?lay.top+lh*1.12:lay.top+lh*2.08; document.documentElement.style.setProperty('--heroY',round(lay.y)+'px'); }
 
 /* ---------- sky: a day that follows the scroll ---------- */
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),SKY=[ // top, bottom, far hill, near hill, night
@@ -121,7 +121,7 @@ function stage(p,t){ const gy=H-G,cam=camS=camAt(p),sx=x=>(x-cam)*S+W/2,c=fx; co
  c.restore();
  for(const [k,a,b,x0,x1,h,z] of LEAP){ const u=(p-a)/(b-a); if(u<=0||u>=1) continue; const s=S*z*(W<600?1.0:1.12),m=size(k,s)[1]; mid(c,k,mix(x0,x1,u)*W,H+m*.6-4*u*(1-u)*(h*H*(W<600?.62:.8)+m*.6),(u-.5)*(rnd(a*9)>.5?5:-5),s); }
  // hero words ride away with the camera
- const he=$h.hero; const off=-cam*S; if(p<1.2){ he.style.visibility='visible'; he.style.transform=`translate3d(${off}px,0,0)`; he.style.opacity=calm?1:ease(1.15,1.5,live); } else he.style.visibility='hidden'; }
+ $h.hint.style.opacity=p<.25?1:0; const he=$h.hero; const off=-cam*S; if(p<1.2){ he.style.visibility='visible'; he.style.transform=`translate3d(${off}px,0,0)`; he.style.opacity=calm?1:ease(1.15,1.5,live); } else he.style.visibility='hidden'; }
 function sparkle(l){ if(rnd(l.i*7)>.2) sparks.push(...Array.from({length:5},()=>({x:l.x+(Math.random()-.5)*lay.lh*.6,y:l.y+lay.lh*.4,vx:(Math.random()-.5)*S*5,vy:-Math.random()*S*3,l:.7,r:S*.035,g:true}))); }
 
 /* ---------- things to throw ---------- */
@@ -162,7 +162,7 @@ $('#more').onclick=()=>{ toyStart(); if(toy.b.length>(W<560?44:90)) return; for(
 addEventListener('pointerdown',e=>{ if(e.target.closest('a,button')) return; for(let i=taps.length-1;i>=0;i--){ const q=taps[i]; if(hypot(e.clientX-q.x,e.clientY-q.y)<q.r){ q.o.hop=now; if(!calm) spark(q.x,q.y-S*.3,9); break; } } });
 
 /* ---------- main loop ---------- */
-const $h={hero:$('#hero'),stage:$('#stage'),play,join:$('#join'),sheet:$('#sheet'),bye:$('#bye'),rew:$('#rew'),bar:$('#barcta'),says:$$('#stage .say')};
+const $h={hero:$('#hero'),hint:$('#hint'),stage:$('#stage'),play,join:$('#join'),sheet:$('#sheet'),bye:$('#bye'),rew:$('#rew'),bar:$('#barcta'),says:$$('#stage .say')};
 const PEEK=[['hanbok',.10],['armor',.27],['copper',.46],['doctor',.65],['camo',.85]].map((q,i)=>({k:q[0],x:q[1],i:i+3,hop:-9})),SIDE=[['Gramophone',.14,-1],['FieldGun',.28,1],['Boiler',.42,-1],['Cannon',.55,1],['TeslaCoil',.68,-1],['Bomb',.80,1],['Generator',.92,-1]];
 const LAST=['camo','wood','tophat','dress','hanbok','copper','steel','doctor','cap','armor'].map((k,i)=>({k,i,hop:-9}));
 let now=0,lastY=scrollY,prev=0,ready=false,acc=0;
