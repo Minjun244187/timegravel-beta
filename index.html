@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Timegravel beta test</title>
+<meta name="description" content="Build it, break it, rewind it. Join the Android beta of Timegravel, a wind-up doll physics sandbox.">
+<meta name="theme-color" content="#176f8a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Timegravel beta test">
+<meta property="og:description" content="Build it, break it, rewind it. Join the Android beta.">
+<meta property="og:url" content="https://minjun244187.github.io/timegravel-beta/">
+<meta property="og:image" content="https://minjun244187.github.io/timegravel-beta/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/dolls.webp">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<canvas id="back" aria-hidden="true"></canvas>
+<canvas id="front" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="ko" lang="ko">한국어</button>
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="ja" lang="ja">日本語</button>
+  </div>
+  <a class="key small" id="barcta" href="#join" data-t="barcta">Sign up</a>
+</header>
+
+<div class="rew" id="rew" aria-hidden="true"><svg viewBox="0 0 40 24" width="34" height="20"><path d="M19 2v20L3 12zM37 2v20L21 12z" fill="currentColor"/></svg><span data-t="rew">Rewinding</span></div>
+
+<main>
+  <section id="stage">
+    <div class="pin">
+      <div class="hero" id="hero">
+        <h1><span class="vh">Timegravel</span></h1>
+        <p class="sub" data-t="sub">A physics sandbox of wind-up dolls. Build it, break it, rewind it.</p>
+        <a class="key" href="#join" data-t="cta">Become a beta tester</a>
+        <p class="hint" data-t="hint">Scroll to make time move</p>
+      </div>
+      <div class="say" data-a="1.02" data-b="2.28"><h2 data-t="h1">Build it</h2><p data-t="p1"></p></div>
+      <div class="say" data-a="2.42" data-b="3.30"><h2 data-t="h2">Drive it</h2><p data-t="p2"></p></div>
+      <div class="say" data-a="3.62" data-b="4.92"><h2 data-t="h3">Break it</h2><p data-t="p3"></p></div>
+      <div class="say" data-a="5.02" data-b="6.55"><h2 data-t="h4">Rewind it</h2><p data-t="p4"></p></div>
+    </div>
+  </section>
+
+  <section id="play">
+    <div class="say on"><h2 data-t="h5">Throw something</h2><p data-t="p5"></p></div>
+    <div class="ctl">
+      <button type="button" class="key" id="hold"><svg viewBox="0 0 40 24" width="30" height="18" aria-hidden="true"><path d="M19 2v20L3 12zM37 2v20L21 12z" fill="currentColor"/></svg><span data-t="hold">Hold to rewind</span></button>
+      <button type="button" class="key plain" id="more" data-t="more">Drop more stuff</button>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="sheet" id="sheet">
+      <h2 data-t="jh">Become a beta tester</h2>
+      <p class="lead" data-t="jl"></p>
+      <p class="note" id="ios" hidden data-t="ios"></p>
+      <div class="note" id="inapp" hidden><p data-t="inapp"></p><button type="button" class="key small plain" id="copy" data-t="copy">Copy this page's link</button></div>
+      <ol>
+        <li><h3 data-t="s1h"></h3><p data-t="s1p"></p>
+          <a class="key big" id="group" href="https://groups.google.com/g/timegravel-beta-testers" target="_blank" rel="noopener" data-t="s1b">Join the tester group</a></li>
+        <li><h3 data-t="s2h"></h3><p data-t="s2p"></p>
+          <a class="key plain" href="https://play.google.com/apps/testing/com.bmstudio.timegravel" target="_blank" rel="noopener" data-t="s2b">Open the test page</a></li>
+        <li><h3 data-t="s3h"></h3><p data-t="s3p"></p></li>
+      </ol>
+      <p class="favor" data-t="favor"></p>
+    </div>
+  </section>
+
+  <section id="bye">
+    <h2 data-t="bh">The dolls are waiting</h2>
+    <a class="key big" href="https://groups.google.com/g/timegravel-beta-testers" target="_blank" rel="noopener" data-t="s1b">Join the tester group</a>
+  </section>
+</main>
+<noscript><p style="position:relative;z-index:9;background:#fff;padding:20px"><a href="https://groups.google.com/g/timegravel-beta-testers">Join the Timegravel beta tester group</a></p></noscript>
+<script src="assets/data.js"></script>
+<script src="assets/matter.min.js"></script>
+<script src="assets/text.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

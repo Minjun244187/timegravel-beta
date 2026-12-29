@@ -1,0 +1,2 @@
+Fonts: Bagel Fat One, Mochiy Pop One, IBM Plex Sans, IBM Plex Sans KR, IBM Plex Sans JP. SIL Open Font License 1.1 (https://openfontlicense.org). Subset for this page.
+Matter.js: MIT License, (c) Liam Brummitt and contributors (https://brm.io/matter-js/).
